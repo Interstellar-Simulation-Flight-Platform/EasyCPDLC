@@ -9,7 +9,7 @@ using System.Runtime.InteropServices;
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("")]
 [assembly: AssemblyProduct("EasyCPDLC ISFP")]
-[assembly: AssemblyCopyright("Copyright © 2022 Joshua Seagrave, ISFP edition modifications Copyright © 2026")]
+[assembly: AssemblyCopyright("Copyright © 2022 Joshua Seagrave, ISFP edition modifications Copyright © 2027")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
 

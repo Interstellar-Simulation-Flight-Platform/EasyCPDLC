@@ -1,6 +1,6 @@
 /*  EASYCPDLC: CPDLC Client for the ISFP Network
     Copyright (C) 2021 Joshua Seagrave joshseagrave@googlemail.com
-    ISFP edition Copyright (C) 2026 Interstellar Simulation Flight Platform
+    ISFP edition Copyright (C) 2026-2027 Interstellar Simulation Flight Platform
     https://github.com/Interstellar-Simulation-Flight-Platform/EasyCPDLC
     Modified under the GNU GPL v3; source must remain available under the same license.
 
@@ -1296,7 +1296,7 @@ namespace EasyCPDLC
             MessageBox.Show(
                 @"EasyCPDLC ISFP
 Copyright (C) 2022 Joshua Seagrave
-ISFP edition Copyright (C) 2026 Interstellar Simulation Flight Platform
+ISFP edition Copyright (C) 2026-2027 Interstellar Simulation Flight Platform
 https://www.flyisfp.com
 
 This program is free software: you can redistribute it and / or modify
